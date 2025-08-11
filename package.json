@@ -18,7 +18,9 @@
     "react-native-web": "^0.20.0",
     "undefined": "@expo/metro/metro-runtime",
     "@expo/metro-runtime": "~5.0.4",
-    "expo-constants": "~17.1.7"
+    "expo-constants": "~17.1.7",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-svg": "15.11.2"
   },
   "devDependencies": {
     "@babel/core": "^7.20.0",
